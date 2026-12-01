@@ -1,0 +1,10 @@
+site_name: Python for Agentic AI Engineers
+site_description: My technical learning journey
+
+theme:
+  name: material
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - content.code.copy
+    - search.highlight
