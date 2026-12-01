@@ -1,0 +1,18 @@
+{% if is_question %}
+  {% set previous = page.previous_page %}
+  {% set next = page.next_page %}
+  {% set previous = previous if previous and previous.file.src_path.startswith("interview/questions/") and not previous.is_index else none %}
+  {% set next = next if next and next.file.src_path.startswith("interview/questions/") and not next.is_index else none %}
+  {% if previous or next %}
+    <nav class="page-navigation" aria-label="Page navigation">
+      {% for direction, destination in [("previous", previous), ("next", next)] %}
+        {% if destination %}
+          <a href="{{ destination.url | url }}" rel="{{ 'prev' if direction == 'previous' else 'next' }}">
+            <span>{{ lang.t("footer." ~ direction) }}</span>
+            {{ destination.title | e }}
+          </a>
+        {% endif %}
+      {% endfor %}
+    </nav>
+  {% endif %}
+{% endif %}

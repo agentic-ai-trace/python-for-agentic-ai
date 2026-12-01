@@ -1,10 +1,91 @@
-site_name: Python for Agentic AI Engineers
-site_description: My technical learning journey
+site_name: Python for Agentic AI
+
+site_description: >
+  A practical guide to Python, Solution Architecture
+  and Agentic AI Engineering.
+
+site_author: Arpan Saini
+
+repo_name: python-for-agentic-ai
+repo_url: https://github.com/arpansaini21/python-for-agentic-ai
+
+copyright: >
+  Copyright &copy; 2026 Arpan Saini
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/arpansaini21
+      name: GitHub Profile
 
 theme:
   name: material
+  custom_dir: overrides
+
+  language: en
+
+  font:
+    text: Roboto
+    code: Roboto Mono
+
+  icon:
+    logo: material/language-python
+    repo: fontawesome/brands/github
+
+  palette:
+    - scheme: default
+      primary: blue
+      accent: blue
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+
+    - scheme: slate
+      primary: teal
+      accent: teal
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+
   features:
+      # Navigation
     - navigation.tabs
-    - navigation.sections
-    - content.code.copy
+    - navigation.tabs.sticky
+    # - navigation.sections
+    # - navigation.expand ( this expand the list for always)
+    - navigation.indexes
+    - navigation.top
+    - navigation.tracking
+
+    # Search
+    - search.suggest
     - search.highlight
+
+    # Code blocks
+    - content.code.copy
+    - content.code.annotate
+
+
+plugins:
+  - search
+  - awesome-nav
+
+extra_css:
+  - stylesheets/question-list.css
+  - stylesheets/page-navigation.css
+
+markdown_extensions:
+  - admonition
+  - attr_list # css
+  - md_in_html # html
+  - tables # table
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+  - toc:
+      permalink: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg

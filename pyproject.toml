@@ -1,13 +1,17 @@
 [project]
-name = "python-master"
+name = "python-for-agentic-ai"
 version = "0.1.0"
 description = "Python learning materials for engineers building agentic AI systems"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
+    "mkdocs-awesome-nav>=3.3.0",
     "mkdocs-material>=9.8.2",
 ]
 
 [build-system]
 requires = ["uv_build>=0.13,<0.14"]
 build-backend = "uv_build"
+
+[tool.uv]
+package = false
