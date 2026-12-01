@@ -1,0 +1,64 @@
+.question-list {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.md-typeset .question-list .md-typeset__scrollwrap {
+  margin: 0;
+  overflow: visible;
+}
+
+.md-typeset .question-list .md-typeset__table {
+  display: block;
+  padding-inline: 0;
+}
+
+.md-typeset .question-list table:not([class]) {
+  display: table;
+  width: 100%;
+  min-width: 30rem;
+}
+
+.question-list th:nth-child(2) {
+  width: 21%;
+}
+
+.question-list th:nth-child(4) {
+  width: 9%;
+  white-space: nowrap;
+}
+
+.question-list th:nth-child(5) {
+  width: 14%;
+}
+
+.question-list th:nth-child(6) {
+  width: 40%;
+}
+
+.md-typeset .question-list table:not([class]) th {
+  min-width: 0;
+}
+
+.md-typeset .question-list table:not([class]) :is(th, td) {
+  padding: 0.45rem 0.55rem;
+  overflow-wrap: anywhere;
+}
+
+.question-list td:first-child {
+  white-space: nowrap;
+}
+
+.md-typeset .question-list td ul {
+  margin: 0;
+  padding-inline-start: 1.1em;
+}
+
+.md-typeset .question-list td ul li {
+  margin-inline-start: 0;
+  margin-bottom: 0.2em;
+}
+
+.md-typeset .question-list td ul li:last-child {
+  margin-bottom: 0;
+}
