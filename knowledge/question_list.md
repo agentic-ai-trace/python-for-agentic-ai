@@ -9,3 +9,4 @@
 | [QL-005](answers/QL-005.md) | When should we use inheritance versus an inner class? | Class Design | Yes | Answer recorded | Inheritance IS-A; composition HAS-A; nested class logical containment. |
 | [QL-006](answers/QL-006.md) | How does the `main()` function work in Python? | Entry Point | Yes | Answer recorded | main is a convention; __name__ identifies module; guard prevents execution on import. |
 | [QL-007](answers/QL-007.md) | What is an abstract class? Explain with an example. | Abstraction | Yes | Answer recorded | ABC and abstractmethod enforce implementation before instantiation; constructors and concrete methods supported; polymorphism. |
+| [QL-008](answers/QL-008.md) | What is composition and why is it needed? | Composition / Class Design | No | Answer recorded | Composition combines objects (HAS-A); delegation, interchangeable dependencies, testability; injection supplies dependencies externally; use inheritance for IS-A. |
